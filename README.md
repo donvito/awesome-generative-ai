@@ -48,6 +48,9 @@ Here is a list of Generative AI information and tools that you can find useful f
 - [Synthesia](https://www.synthesia.io/): An AI video generation platform that allows you to create videos with AI avatars by simply typing in text.
 - [HeyGen](https://app.heygen.com/) HeyGen is an AI video maker that helps you turn text into spokesperson videos by typing. Make videos as simply as making PowerPoints. AI Avatars. 
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Open-source CLI and MCP tools for local short-video structure analysis, editable VFML projects, and costed variant scripts.
+
 ## Hosting
 
 - [Hugging Face](https://huggingface.co/): A platform hosting a large collection of pre-trained AI models and tools for deploying machine learning applications.
