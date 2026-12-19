@@ -41,6 +41,7 @@ Here is a list of Generative AI information and tools that you can find useful f
 
 - [ElevenLabs](https://elevenlabs.io/): An AI tool for generating natural-sounding voiceovers and audio content.
 - [Descript](https://www.descript.com/): A powerful tool for audio and video editing, which also offers AI-based transcription and voice synthesis.
+- [Name in Tune](https://nameintune.com/): Personalized English song gifts from names and shared memories, with lyric review before paid MP3/WAV delivery and a private gift page.
 
 ## Video
 
