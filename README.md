@@ -50,6 +50,8 @@ Here is a list of Generative AI information and tools that you can find useful f
 
 ## Hosting
 
+- [SealedIn](https://sealedin.ai): Privacy-focused AI router with no account or registration required, uncensored models and abliterated routes; prepaid inference and free MCP model/documentation discovery.
+
 - [Hugging Face](https://huggingface.co/): A platform hosting a large collection of pre-trained AI models and tools for deploying machine learning applications.
 - [Google Colab](https://colab.research.google.com/): A free cloud service that allows you to run Jupyter Notebooks in the cloud with access to GPUs.
 - [Replicate](https://replicate.com) Run AI with APIs. Run and fine-tune open-source LLM and Image Generation models. Replicate has APIs which is easy to use.
