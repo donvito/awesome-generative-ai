@@ -41,6 +41,7 @@ Here is a list of Generative AI information and tools that you can find useful f
 
 - [ElevenLabs](https://elevenlabs.io/): An AI tool for generating natural-sounding voiceovers and audio content.
 - [Descript](https://www.descript.com/): A powerful tool for audio and video editing, which also offers AI-based transcription and voice synthesis.
+- [ReMynd](https://remyndai.com): macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Video
 
